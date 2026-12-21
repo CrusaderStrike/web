@@ -3,86 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Crusader Strike — guild websites, Dungeon Run and World PvP rankings, and a WoW Forever addon for your community.">
-  <meta name="theme-color" content="#0b0907">
-  <title>Crusader Strike — World of Warcraft Forever community platform</title>
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/design-system.css">
-  <link rel="stylesheet" href="css/landing.css">
+  <meta name="color-scheme" content="dark">
+  <title>CrusaderStrike</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #121314;
+      --fg: #eceae6;
+      --muted: #9b9790;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    main {
+      max-width: 36rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(2rem, 6vw, 3.25rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+    }
+  </style>
 </head>
 <body>
-  <a class="cs-skip-link" href="#main">Skip to content</a>
-  <header class="cs-wrap cs-header">
-    <a class="cs-brand" href="index.html">
-      <img src="assets/logo.svg" width="40" height="40" alt="">
-      <span>Crusader Strike</span>
-    </a>
-    <nav aria-label="Primary">
-      <ul class="cs-nav">
-        <li><a href="#pitch">Features</a></li>
-        <li><a href="leaderboards.html">Leaderboards</a></li>
-        <li><a href="rankings.html">Rankings</a></li>
-        <li><a href="guild.html">Guilds</a></li>
-        <li id="nav-bnet" hidden><a href="https://api.crusaderstrike.com/api/v1/auth/blizzard/login?return_to=%2Fprofile%2F" class="cs-btn cs-btn-sm cs-btn-bnet cs-btn-bnet--compact">Login / Create account with Battle.net</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="main">
-    <div class="cs-wrap"><p id="home-status" class="home-status" role="status" tabindex="-1" hidden></p></div>
-    <section class="cs-wrap hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title" class="cs-display">Forge your WoW Forever community</h1>
-        <p class="lede">
-          Crusader Strike is a World of Warcraft Forever platform for guilds: websites that look the part,
-          Dungeon Run and World PvP rankings, and an addon that keeps your roster in the fight.
-        </p>
-        <div class="cta-row">
-          <a class="cs-btn cs-btn-bnet" id="hero-bnet" href="https://api.crusaderstrike.com/api/v1/auth/blizzard/login?return_to=%2Fprofile%2F" hidden>Sign in with Battle.net</a>
-          <a class="cs-btn cs-btn-primary" href="#pitch">See what ships</a>
-        </div>
-        <div id="hero-bnet-notes" class="hero-bnet-notes" hidden>
-          <p id="hero-bnet-redirect">You'll be redirected to the official Battle.net sign-in page.</p>
-          <p id="hero-bnet-disclaimer">Crusader Strike is a fan site. It is not affiliated with or endorsed by Blizzard Entertainment.</p>
-        </div>
-      </div>
-      <div class="hero-mark" aria-hidden="true">
-        <img src="assets/logo.svg" width="280" height="280" alt="">
-      </div>
-    </section>
-
-    <section id="pitch" class="cs-wrap cs-section" aria-labelledby="pitch-title">
-      <h2 id="pitch-title" class="cs-display">Built for guilds that still take the open world seriously</h2>
-      <p class="cs-section-intro">
-        Whether you run a raiding guild or a World PvP warband, Crusader Strike gives you a home page,
-        competitive ladders, and tools that stay out of the way until you need them.
-      </p>
-      <div class="cards">
-        <article class="cs-card">
-          <h3>Guild websites</h3>
-          <p>Claim a guild page with roster highlights, progression, and recruitment — branded with the Crusader Strike shield.</p>
-        </article>
-        <article class="cs-card">
-          <h3>Dungeon Run &amp; World PvP rankings</h3>
-          <p>Climb ladders for timed dungeon runs and open-world PvP. Compare alts, brackets, and rival guilds without leaving the game.</p>
-        </article>
-        <article class="cs-card">
-          <h3>The addon</h3>
-          <p>A lightweight WoW Forever addon that syncs what matters for rankings and guild ops — no bloat, no drama.</p>
-        </article>
-      </div>
-    </section>
-
+  <main>
+    <h1>CrusaderStrike</h1>
+    <p>nothing to see here</p>
   </main>
-
-  <footer class="cs-wrap cs-footer">
-    <span>© Crusader Strike — for Azeroth, Forever.</span>
-    <span class="cs-footer-tm">Battle.net is a trademark or registered trademark of Blizzard Entertainment, Inc.</span>
-    <span><a href="https://github.com/CrusaderStrike/web">Source</a></span>
-  </footer>
-
-  <script src="js/config.js"></script>
-  <script src="js/bnet-return.js"></script>
-  <script src="js/nav-flags.js"></script>
 </body>
 </html>
